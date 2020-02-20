@@ -2,7 +2,7 @@
 
 This project follows a forking workflow. This means that batches performing iterations on this project will create their own organizations which will contain forks of the official project's public repositories. For a more detailed explanation of this workflow strategy visit [here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). 
 
-Trainers, or their associates, should create an organization for your iteration. Once in created, the official repositories can be forked into the iteration's organization. This will allow individual iterations to leverage their own Git workflow, separate from the official project. When a feature or a fix is complete, the maintainers of the organization can open a pull request from their fork to the official project.
+Trainers, or their associates, should create an organization for your iteration. Once in created, the official repositories can be forked into the iteration's organization. This will allow individual iterations to leverage their own Git workflow, separate from the official project. When a feature or a fix is complete, the maintainers of the iteration's organization can open a pull request from their fork to the official project.
 
 ---
 
