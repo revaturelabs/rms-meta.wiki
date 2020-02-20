@@ -1,10 +1,14 @@
-## Git Workflow
+# Git Workflow
 
-This project follows a forking workflow. For a detailed explanation of this workflow strategy visit [here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). 
+This project follows a forking workflow. This means that batches that perform iterations on this project will create their own organizations for which to fork this project's public repositories. Features and fixes completed in an iteration can open a pull request to the official repository. For a more detailed explanation of this workflow strategy visit [here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). 
+
+Trainers, or their associates, should create an organization for your iteration. Once in created, the official repositories can be forked into the iteration's organization. This will allow individual iterations to leverage their own Git workflow, separate from the official project. When a feature or a fix is complete, the maintainers of the organization can open a pull request from their fork to the official project.
+
+---
 
 ## Configuring Git Bash with Git Hooks and Aliases
 
-All Java files in every microservice should comply with [Google's Java Style Guide](https://google.github.io/styleguide/javaguide.html). This ensures that the code remains clean, consistent and documented throughout future sprints. The pre-commit hook is located in the `.env-config` directory. It scans through staged Java files using CheckStyles and flags any styling issues. It is the developer's job to fix them. However, this task is made a little easier if the environment is properly configured. Running `env-config.sh` will handle this configuration. The steps to configure the environment are as follows (instructions are provided as if on Windows, but this script can also be run on OSX, a *nix OS or FreeBSD):
+All Java files in every microservice should comply with [Google's Java Style Guide](https://google.github.io/styleguide/javaguide.html). This ensures that the code remains clean, consistent and documented throughout future iterations. The pre-commit hook is located in the `.env-config` directory. It scans through staged Java files using CheckStyles and flags any styling issues. It is the developer's job to fix them. However, this task is made a little easier if the environment is properly configured. Running `env-config.sh` will handle this configuration. The steps to configure the environment are as follows (instructions are provided as if on Windows, but this script can also be run on OSX, a *nix OS or FreeBSD):
 
 1. Open Git bash
 2. Navigate to the cloned meta repo
@@ -13,6 +17,8 @@ All Java files in every microservice should comply with [Google's Java Style Gui
 5. Test by running `google-style-formatter --help`. An explanation of the different flags (options) provided by the formatter should appear.
 
 **NOTE:** `env-config.sh` targets the expected default shell used by the target OS. For OSX/MacOS users, step four will be the same as above. But for Linux and FreeBSD users, the command will be `source ~/.bashrc` and `source ~/.tcshrc`, respectively.
+
+---
 
 ## Configuring `meta`
 
