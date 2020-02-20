@@ -14,3 +14,22 @@ All Java files in every microservice should comply with [Google's Java Style Gui
 5. Test by running `google-style-formatter --help`. An explanation of the different flags (options) provided by the formatter should appear.
 
 **NOTE:** `env-config.sh` targets the expected default shell used by the target OS. For OSX/MacOS users, step four will be the same as above. But for Linux and FreeBSD users, the command will be `source ~/.bashrc` and `source ~/.tcshrc`, respectively.
+
+## Configuring `meta`
+
+Executing the command: `npm i -g meta` will globally install the `meta` NPM package and allow you to execute `meta` commands within a properly configured meta-repository directory.
+
+For information on `meta`, visit the [NPM website](https://www.npmjs.com/package/meta)
+
+#### Step by Step
+
+1. Open a terminal of your choice
+2. Execute the command: `npm i -g meta`
+3. Set up a NEW directory for the `meta-repo`
+4. Navigate into the newly created directory 
+5. Execute the command: `git clone https://github.com/Revature-RMS/meta-repo`
+> This will pull the `meta-repo` which contains a `.meta` file that will allow you to execute `meta` commands.
+6. Navigate into the newly cloned `meta-repo` folder
+7. Execute the command: `meta git update`
+> This will clone all of the repositories specified within the `.meta` file into the current directory.
+8. Open the projects in an IDE of your choice
