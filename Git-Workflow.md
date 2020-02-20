@@ -1,7 +1,6 @@
-## Git Overview
-For traversing the services in Git use the commands such as `git checkout -b <branch-name>`, `git pull` and `git push`.
+## Git Workflow
 
-Avoid using commands like `meta git add`, `meta git commit`, or `meta git push` as it is rarely following good Gitflow practices to have multiple commits you'd like to make all at once across multiple repositories within a single MSE.
+This project follows a forking workflow. For a detailed explanation of this workflow strategy visit [here](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow). 
 
 ## Configuring Git Bash with Git Hooks and Aliases
 
