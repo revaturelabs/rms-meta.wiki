@@ -4,11 +4,11 @@ Revature Resource Management System (RMS) enables Revature management the abilit
 
 # Purpose of this repository
 
-This is repository is a meta-repository that can be used to clone all of the other repositories within this organization using `meta`. If you do not have `meta` installed from NPM, you will need to refer to the [Getting Started]() page.
+This is repository is a meta-repository that can be used to clone all of the other repositories within this organization using `meta`. If you do not have `meta` installed from NPM, you will need to refer to the [Git Workflow](https://github.com/revaturelabs/rms-meta/wiki/Git-Workflow) page.
 
 # Architecture
 
-The UI for RMS is written in React with TypeScript and is supported by a microservice ecosystem (MSE) which exposes a RESTful API. This microservice ecosystem is following a **configuration-first** pattern, which means that _all_ services retrieve their configuration from a deployed configuration service. For information on how to deploy this MSE locally, without relying on the deployed configuration service, please see [Deploying Locally]().
+The UI for RMS is written in React with TypeScript and is supported by a microservice ecosystem (MSE) which exposes a RESTful API. This microservice ecosystem is following a **configuration-first** pattern, which means that _all_ services retrieve their configuration from a deployed configuration service.
 
 # Services
 
