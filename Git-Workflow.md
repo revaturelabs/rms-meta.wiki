@@ -6,20 +6,6 @@ Trainers, or their associates, should create an organization for your iteration.
 
 ---
 
-## Configuring Git Bash with Git Hooks and Aliases
-
-All Java files in every microservice should comply with [Google's Java Style Guide](https://google.github.io/styleguide/javaguide.html). This ensures that the code remains clean, consistent and documented throughout future iterations. The pre-commit hook is located in the `.env-config` directory. It scans through staged Java files using CheckStyles and flags any styling issues. It is the developer's job to fix them. However, this task is made a little easier if the environment is properly configured. Running `env-config.sh` will handle this configuration. The steps to configure the environment are as follows (instructions are provided as if on Windows, but this script can also be run on OSX, a *nix OS or FreeBSD):
-
-1. Open Git bash
-2. Navigate to the cloned meta repo
-3. Run `./env-config.sh`
-4. Run `source ~/.bash_profile`
-5. Test by running `google-style-formatter --help`. An explanation of the different flags (options) provided by the formatter should appear.
-
-**NOTE:** `env-config.sh` targets the expected default shell used by the target OS. For OSX/MacOS users, step four will be the same as above. But for Linux and FreeBSD users, the command will be `source ~/.bashrc` and `source ~/.tcshrc`, respectively.
-
----
-
 ## Configuring `meta`
 
 Executing the command: `npm i -g meta` will globally install the `meta` NPM package and allow you to execute `meta` commands within a properly configured meta-repository directory.
